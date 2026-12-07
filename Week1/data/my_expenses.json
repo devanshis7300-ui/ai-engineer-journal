@@ -1,0 +1,17 @@
+[
+  {
+    "amount": 12,
+    "category": "food",
+    "note": "lunch"
+  },
+  {
+    "amount": 1200,
+    "category": "housing",
+    "note": "rent"
+  },
+  {
+    "amount": 15,
+    "category": "transport",
+    "note": ""
+  }
+]

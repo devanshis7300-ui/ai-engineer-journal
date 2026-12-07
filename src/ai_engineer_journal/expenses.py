@@ -1,4 +1,5 @@
-from dataclasses import dataclass
+import json
+from dataclasses import dataclass, asdict
 
 @dataclass
 class Expense:
@@ -33,3 +34,14 @@ class ExpenseTracker:
         for e in self.expenses:
             totals[e.category] = totals.get(e.category, 0) + e.amount
         return totals
+
+    def save(self, path: str):
+        data = [asdict(e) for e in self.expenses]
+        with open(path, "w") as f:
+            json.dump(data, f, indent=2)
+
+    def load(self, path: str):
+        with open(path, "r") as f:
+            data = json.load(f)
+        self.expenses = [Expense(**e) for e in data]
+
