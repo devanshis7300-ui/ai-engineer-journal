@@ -1,0 +1,11 @@
+date,category,amount,note
+2026-12-01,food,12.50,lunch
+2026-12-01,transport,2.75,bus
+2026-12-02,housing,1200,rent
+2026-12-03,food,4.50,coffee
+2026-12-04,entertainment,15.99,movie
+2026-12-05,food,38.20,groceries
+2026-12-06,transport,22.00,taxi
+2026-12-07,food,abc,typo
+2026-12-08,utilities,85.40,electricity
+2026-12-09,food,,missing
