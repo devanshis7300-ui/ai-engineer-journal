@@ -12,7 +12,6 @@
 | Count all rows | `len(df)` | COUNT(*)|
 | Count non-missing | `df["TotalCharges"].count()` | COUNT(TotalCharges) |
 | Find missing values | `df[df["TotalCharges"].isna()]` |WHERE TotalCharges IS NULL |
-
 | Inner join (matches only) | `a.merge(b, on="key")` | `FROM a JOIN b ON a.key = b.key` |
 | Left join (keep all of a) | `a.merge(b, on="key", how="left")` | `FROM a LEFT JOIN b ON a.key = b.key` |
 | Compare with the average | `df[df["x"] > df["x"].mean()]` | `WHERE x > (SELECT AVG(x) FROM t)` |
